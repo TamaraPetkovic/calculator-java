@@ -1,0 +1,784 @@
+[
+  {
+    "id": "BB01",
+    "title": "Sabiranje",
+    "input": "4+5",
+    "expected": "9.0",
+    "category": "osnovno",
+    "outputs": [
+      "9.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB02",
+    "title": "Izraz iz zadatka",
+    "input": "10+5*4+3",
+    "expected": "33.0",
+    "category": "osnovno",
+    "outputs": [
+      "33.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB03",
+    "title": "Prioritet množenja",
+    "input": "2+3*4",
+    "expected": "14.0",
+    "category": "osnovno",
+    "outputs": [
+      "14.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB04",
+    "title": "Oduzimanje",
+    "input": "10-3",
+    "expected": "7.0",
+    "category": "osnovno",
+    "outputs": [
+      "7.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB05",
+    "title": "Množenje",
+    "input": "6*7",
+    "expected": "42.0",
+    "category": "osnovno",
+    "outputs": [
+      "42.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB06",
+    "title": "Deljenje",
+    "input": "10/4",
+    "expected": "2.5",
+    "category": "osnovno",
+    "outputs": [
+      "2.5"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB07",
+    "title": "Jednak prioritet / pa *",
+    "input": "8/4*2",
+    "expected": "4.0",
+    "category": "osnovno",
+    "outputs": [
+      "4.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB08",
+    "title": "Jednak prioritet * pa /",
+    "input": "8*4/2",
+    "expected": "16.0",
+    "category": "osnovno",
+    "outputs": [
+      "16.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB09",
+    "title": "Jednak prioritet - pa +",
+    "input": "10-3+2",
+    "expected": "9.0",
+    "category": "osnovno",
+    "outputs": [
+      "9.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB10",
+    "title": "Jednak prioritet + pa -",
+    "input": "10+3-2",
+    "expected": "11.0",
+    "category": "osnovno",
+    "outputs": [
+      "11.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB11",
+    "title": "Oduzimanje sleva nadesno",
+    "input": "10-3-2",
+    "expected": "5.0",
+    "category": "osnovno",
+    "outputs": [
+      "5.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB12",
+    "title": "Deljenje sleva nadesno",
+    "input": "8/4/2",
+    "expected": "1.0",
+    "category": "osnovno",
+    "outputs": [
+      "1.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB13",
+    "title": "Početni minus",
+    "input": "-5+2",
+    "expected": "-3.0",
+    "category": "osnovno",
+    "outputs": [
+      "-3.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB14",
+    "title": "Početni plus",
+    "input": "+5+2",
+    "expected": "7.0",
+    "category": "osnovno",
+    "outputs": [
+      "7.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB15",
+    "title": "Jedan broj",
+    "input": "42",
+    "expected": "42.0",
+    "category": "osnovno",
+    "outputs": [
+      "42.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB16",
+    "title": "Nula",
+    "input": "0",
+    "expected": "0.0",
+    "category": "osnovno",
+    "outputs": [
+      "0.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB17",
+    "title": "Decimalni operandi",
+    "input": "0.5+0.25",
+    "expected": "0.75",
+    "category": "osnovno",
+    "outputs": [
+      "0.75"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB18",
+    "title": "Razmaci oko operanada",
+    "input": " 4 + 5 ",
+    "expected": "9.0",
+    "category": "osnovno",
+    "outputs": [
+      "9.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB19",
+    "title": "Neispravna slova",
+    "input": "abc",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "ERROR"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB20",
+    "title": "Slovo uz broj",
+    "input": "2a+3",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "ERROR"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB21",
+    "title": "Pogrešan početni operator",
+    "input": "*5",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "ERROR"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB22",
+    "title": "Dva uzastopna plusa",
+    "input": "5++2",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "ERROR"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB23",
+    "title": "Dve uzastopne kose crte",
+    "input": "5//2",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "ERROR"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB24",
+    "title": "Samo razmaci",
+    "input": "   ",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "ERROR"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB25",
+    "title": "Prazan unos",
+    "input": "",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      ""
+    ],
+    "exit_code": 1,
+    "stderr": "Exception in thread \"main\" java.lang.StringIndexOutOfBoundsException: Index 0 out of bounds for length 0\n\tat java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:55)\n\tat java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:52)\n\tat java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:213)\n\tat java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:210)\n\tat java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:98)\n\tat java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:106)\n\tat java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:302)\n\tat java.base/java.lang.String.checkIndex(String.java:4822)\n\tat java.base/java.lang.StringLatin1.charAt(StringLatin1.java:46)\n\tat java.base/java.lang.String.charAt(String.java:1544)\n\tat Calculator.evaluateExpression(Calculator.java:32)\n\tat Calculator.Run(Calculator.java:25)\n\tat Start.main(Start.java:19)\n",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB26",
+    "title": "Završni plus",
+    "input": "1+",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "1.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB27",
+    "title": "Završni minus",
+    "input": "2-",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "2.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB28",
+    "title": "Završno množenje",
+    "input": "3*",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "3.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB29",
+    "title": "Završno deljenje",
+    "input": "4/",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "4.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB30",
+    "title": "Završni operator u dužem izrazu",
+    "input": "1+2+",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "3.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB31",
+    "title": "Samo plus",
+    "input": "+",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "0.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB32",
+    "title": "Samo minus",
+    "input": "-",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "0.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB33",
+    "title": "Samo množenje",
+    "input": "*",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "0.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB34",
+    "title": "Samo deljenje",
+    "input": "/",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "0.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB35",
+    "title": "Više završnih operatora",
+    "input": "1++",
+    "expected": "ERROR",
+    "category": "validacija",
+    "outputs": [
+      "1.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB36",
+    "title": "Deljenje nulom",
+    "input": "5/0",
+    "expected": "ERROR",
+    "category": "granice",
+    "outputs": [
+      "Infinity"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB37",
+    "title": "Nula kroz nulu",
+    "input": "0/0",
+    "expected": "ERROR",
+    "category": "granice",
+    "outputs": [
+      "NaN"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB38",
+    "title": "Preciznost celog broja",
+    "input": "16777216+1",
+    "expected": "16777217.0",
+    "category": "granice",
+    "outputs": [
+      "1.6777216E7"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB39",
+    "title": "Prekoračenje numeričkog opsega",
+    "input": "3.4e38*2",
+    "expected": "ERROR",
+    "category": "granice",
+    "outputs": [
+      "Infinity"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB40",
+    "title": "Specijalni NaN kao unos",
+    "input": "NaN",
+    "expected": "ERROR",
+    "category": "granice",
+    "outputs": [
+      "NaN"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB41",
+    "title": "Specijalna beskonačnost kao unos",
+    "input": "Infinity",
+    "expected": "ERROR",
+    "category": "granice",
+    "outputs": [
+      "Infinity"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB42",
+    "title": "Negativan drugi operand uz množenje",
+    "input": "2*-3",
+    "expected": "-6.0",
+    "category": "prosireno",
+    "outputs": [
+      "ERROR"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB43",
+    "title": "Negativan drugi operand uz deljenje",
+    "input": "6/-2",
+    "expected": "-3.0",
+    "category": "prosireno",
+    "outputs": [
+      "ERROR"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB44",
+    "title": "Oduzimanje negativnog broja",
+    "input": "5--2",
+    "expected": "7.0",
+    "category": "prosireno",
+    "outputs": [
+      "ERROR"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB45",
+    "title": "Pozitivan eksponent",
+    "input": "1e3+2",
+    "expected": "1002.0",
+    "category": "prosireno",
+    "outputs": [
+      "1002.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB46",
+    "title": "Negativan eksponent",
+    "input": "1e-3+2",
+    "expected": "2.001",
+    "category": "prosireno",
+    "outputs": [
+      "ERROR"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB47",
+    "title": "Zagrade",
+    "input": "2*(3+4)",
+    "expected": "14.0",
+    "category": "van_obaveznog_opsega",
+    "outputs": [
+      "ERROR"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB48",
+    "title": "Decimalni zarez",
+    "input": "1,5+2",
+    "expected": "3.5",
+    "category": "van_obaveznog_opsega",
+    "outputs": [
+      "ERROR"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB49",
+    "title": "Dugačak izraz",
+    "input": "1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1",
+    "expected": "5000.0",
+    "category": "robustnost",
+    "outputs": [
+      ""
+    ],
+    "exit_code": 1,
+    "stderr": "Exception in thread \"main\" java.lang.StackOverflowError\n\tat Calculator.Calculate(Calculator.java:76)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n\tat Calculator.Calculate(Calculator.java:170)\n",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB50",
+    "title": "Uzastopni ispravni izrazi",
+    "input": [
+      "4+5",
+      "7-2"
+    ],
+    "expected": [
+      "9.0",
+      "5.0"
+    ],
+    "category": "sesija",
+    "outputs": [
+      "9.0",
+      "5.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB51",
+    "title": "Prethodni rezultat nakon samog operatora",
+    "input": [
+      "4+5",
+      "*"
+    ],
+    "expected": [
+      "9.0",
+      "ERROR"
+    ],
+    "category": "sesija",
+    "outputs": [
+      "9.0",
+      "9.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB52",
+    "title": "Prethodni rezultat nakon kose crte",
+    "input": [
+      "7-2",
+      "/"
+    ],
+    "expected": [
+      "5.0",
+      "ERROR"
+    ],
+    "category": "sesija",
+    "outputs": [
+      "5.0",
+      "5.0"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "timeout": false,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB53",
+    "title": "Komanda za završetak",
+    "input": "exit\n",
+    "expected_exit_code": 0,
+    "category": "ulaz_izlaz",
+    "stdout": "Enter expression here (type 'exit' to quit):\n",
+    "stderr": "",
+    "exit_code": 0,
+    "matches_criterion": true
+  },
+  {
+    "id": "BB54",
+    "title": "Kraj ulaza bez izraza",
+    "input": "",
+    "expected_exit_code": 0,
+    "category": "ulaz_izlaz",
+    "stdout": "Enter expression here (type 'exit' to quit):\n",
+    "stderr": "Exception in thread \"main\" java.util.NoSuchElementException: No line found\n\tat java.base/java.util.Scanner.nextLine(Scanner.java:1660)\n\tat Start.main(Start.java:13)\n",
+    "exit_code": 1,
+    "matches_criterion": false
+  },
+  {
+    "id": "BB55",
+    "title": "Više redova u preusmerenom ulazu",
+    "input": "4+5\nexit\n",
+    "expected_exit_code": 0,
+    "category": "ulaz_izlaz",
+    "stdout": "Enter expression here (type 'exit' to quit):\n9.0\n",
+    "stderr": "Exception in thread \"main\" java.util.NoSuchElementException: No line found\n\tat java.base/java.util.Scanner.nextLine(Scanner.java:1660)\n\tat Start.main(Start.java:13)\n",
+    "exit_code": 1,
+    "matches_criterion": false
+  }
+]

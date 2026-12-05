@@ -1,0 +1,284 @@
+# Assignment — Testiranje kalkulatora
+
+## Predmet i postupak testiranja
+
+Datum: 05.12.2026.
+Repozitorijum: https://github.com/TamaraPetkovic/calculator-java
+Testirana polazna verzija: ae172b12510db102dbcb7428fcc9ce68ff945350.
+Okruženje izvršavanja: Linux, OpenJDK 21.0.13.1; jedinični test: JUnit 4.13.2.
+Maven 3.9.11 i Surefire 3.5.2 korišćeni su za pokretanje jediničnog testa.
+
+Sistemske provere obavljene su nad stvarnim konzolnim programom `Start`:
+slanje korisničkog unosa na standardni ulaz, posmatranje standardnog izlaza,
+izlaza za greške i završnog koda procesa. Za ove provere nisu pozivane interne
+metode kalkulatora. Proveravani su ispravni izrazi, prioritet i redosled
+operacija, neispravni unosi, granične vrednosti i uzastopna računanja.
+
+Za BB01–BB49 pokretan je nov proces za svaki slučaj. BB50–BB52 proveravaju
+više unosa u jednoj sesiji. Svaki naredni unos slat je tek nakon prethodnog
+odgovora; sesije su zatvarane komandom `exit` ako program prethodno nije pao.
+BB53–BB55 posebno proveravaju završetak i preusmereni ulaz.
+
+`Calculator.java` i `Start.java` nisu izmenjeni. Postojeći README čuva izveštaj
+iz prethodnog assignmenta; njegove LOC vrednosti odnose se na tadašnju predaju,
+pre dodavanja testova i ovih fajlova. Ovo je zaseban izveštaj dinamičkog testiranja.
+
+## Kriterijumi i granice zaključivanja
+
+Za ispravne izraze sa operacijama +, -, * i / očekuje se matematički rezultat,
+uz prioritet množenja i deljenja i računanje sleva nadesno unutar istog prioriteta.
+Za sintaksno neispravan unos usvojen je kriterijum: prijaviti grešku, ne vraćati
+izmišljen ili prethodni rezultat i ne završiti program neobrađenim izuzetkom.
+Oznaka `ERROR` u tabeli predstavlja očekivano odbijanje unosa; tekst poruke ne mora
+doslovno biti `ERROR`. Za kraj ulaza očekuje se uredan završetak.
+
+Zadatak ne definiše numeričku preciznost, opseg, deljenje nulom, posebne vrednosti,
+zagrade, decimalni zarez, eksponentni zapis niti sve oblike unarnog minusa.
+Njihovo ponašanje je zato zabeleženo kao ograničenje ili otvoreno pitanje za
+kriterijume prihvatljivosti, a ne kao nedvosmisleno kršenje zadatka.
+Za dugačak izraz prihvatljiv je i jasan odgovor da je dostignuto ograničenje;
+neobrađeni pad nije prihvatljiv. Konkretna granica zavisi od okruženja/JVM steka.
+
+## Sažetak rezultata
+
+Izvršeno je 55 sistemskih slučajeva:
+
+- 27 slučajeva dalo je očekivani odgovor.
+- 16 slučajeva reprodukuje propuste opisane u sedam grupa D01–D07.
+- 12 slučajeva beleži ograničenja ili zahteva dopunu specifikacije.
+
+Broj neusaglašenih istraživačkih očekivanja nije isto što i broj potvrđenih
+grešaka. Srodni slučajevi objedinjeni su u istu grupu propusta.
+Pored sistemskih provera izvršen je jedan JUnit jedinični test: uspešan.
+
+## Detektovani propusti
+
+### D01 — Prazan unos ruši program
+
+Slučaj: BB25. Ozbiljnost: visoka.
+Koraci: pokrenuti program i odmah pritisnuti Enter, bez teksta.
+Očekivano: poruka o neispravnom/praznom unosu i mogućnost novog unosa.
+Stvarno: `StringIndexOutOfBoundsException: Index 0 out of bounds for length 0`;
+proces se završava kodom 1, bez rezultata i bez mogućnosti nastavka sesije.
+
+### D02 — Završni operatori se prećutno prihvataju
+
+Slučajevi: BB26–BB30 i BB35. Ozbiljnost: srednja.
+Koraci: u novoj sesiji uneti `1+`, `2-`, `3*`, `4/`, `1+2+` ili `1++`.
+Očekivano: odbijanje nepotpunog izraza jer nedostaje operand.
+Stvarno: redom `1.0`, `2.0`, `3.0`, `4.0`, `3.0` i `1.0`; nema poruke o grešci.
+Korisnik dobija uverljiv broj za izraz koji nije potpun.
+
+### D03 — Samostalan operator dobija brojčani rezultat
+
+Slučajevi: BB31–BB34. Ozbiljnost: srednja.
+Koraci: u zasebnim novim sesijama uneti samo `+`, `-`, `*` ili `/`.
+Očekivano: odbijanje unosa bez operanada.
+Stvarno: svaki od ova četiri unosa vraća `0.0`.
+
+### D04 — Neispravan unos može ponoviti prethodni rezultat
+
+Slučajevi: BB51 i BB52. Ozbiljnost: visoka zbog mogućeg pogrešnog tumačenja rezultata.
+Koraci: u jednoj sesiji uneti `4+5`, sačekati `9.0`, zatim uneti samo `*`.
+Stvarno: drugi odgovor je ponovo `9.0`, umesto greške.
+Druga reprodukcija: `7-2`, zatim `/` daje `5.0`, pa ponovo `5.0`.
+Očekivano: odbiti drugi unos. Odgovor na neispravan izraz ne treba da zavisi od
+prethodne računice. BB33 i BB34 pokazuju da isti operator u novom procesu daje `0.0`.
+
+### D05 — Dugačak ispravan izraz ruši program
+
+Slučaj: BB49. Ozbiljnost: srednja.
+Ulaz: 5.000 jedinica spojenih znakom `+` (4.999 operatora, ukupno 9.999 znakova).
+Očekivano: `5000.0`, ili kontrolisana poruka o ograničenju dužine izraza.
+Stvarno u testiranom okruženju: `StackOverflowError`, završni kod 1, bez rezultata.
+Ne tvrdi se da je 9.999 znakova najmanja dužina koja izaziva pad.
+
+### D06 — Kraj standardnog ulaza izaziva neobrađen izuzetak
+
+Slučaj: BB54. Ozbiljnost: niska.
+Koraci: pokrenuti program sa praznim ulaznim tokom, odnosno poslati EOF.
+Očekivano: uredan završetak bez traga izuzetka.
+Stvarno: `NoSuchElementException: No line found`, završni kod 1.
+Ovo nije isto što i BB25: ovde nema reda na ulazu, dok BB25 sadrži prazan red.
+
+### D07 — Preusmereni ulaz sa više redova ne obrađuje se do kraja
+
+Slučaj: BB55. Ozbiljnost: srednja za upotrebu preusmerenog ulaza.
+Koraci: pripremiti ulazni fajl sa redovima `4+5` i `exit`, pa ga proslediti programu.
+Očekivano: `9.0`, zatim uredan završetak komandom `exit`.
+Stvarno: ispisuje `9.0`, ali se potom završava sa
+`NoSuchElementException: No line found` i kodom 1.
+BB50 pokazuje da dva ispravna izraza rade kada se šalju jedan po jedan;
+BB53 potvrđuje da samostalna komanda `exit` radi. Problem se reprodukuje kada
+je više redova unapred dostupno u ulaznom toku.
+
+## Ograničenja i pitanja za kriterijume prihvatljivosti
+
+- BB36–BB37: `5/0` daje `Infinity`, a `0/0` daje `NaN`. Potrebno je odlučiti
+  da li korisnik treba da dobije ove vrednosti ili jasnu poruku o deljenju nulom.
+- BB38: `16777216+1` daje `1.6777216E7` (16.777.216), umesto matematički tačnih
+  16.777.217. Potvrđeno je ograničenje numeričke preciznosti; dozvoljeni opseg
+  i toleranciju zaokruživanja treba definisati pre konačne ocene prihvatljivosti.
+- BB39: `3.4e38*2` daje `Infinity`, bez upozorenja o prekoračenju opsega.
+- BB40–BB41: samostalni unosi `NaN` i `Infinity` prihvataju se kao rezultati.
+  Specifikacijom treba odrediti da li su dozvoljeni operandi.
+- BB42–BB44: `2*-3`, `6/-2` i `5--2` daju `ERROR`, iako početni minus radi
+  (`-5+2` daje `-3.0`). Ako treba podržati negativan operand posle operatora,
+  očekivani rezultati su `-6.0`, `-3.0` i `7.0`.
+- BB45–BB46: pozitivan eksponent radi (`1e3+2` → `1002.0`), dok negativan ne radi
+  (`1e-3+2` → `ERROR`; matematički rezultat `2.001`). Podrška eksponentnom zapisu
+  nije navedena u zadatku i potrebno ju je precizirati.
+- BB47: zagrade nisu podržane (`2*(3+4)` → `ERROR`). Njihova podrška nije zahtevana
+  samim navođenjem prioriteta operacija, pa ovo nije označeno kao potvrđena greška.
+- BB48: decimalni zarez nije podržan (`1,5+2` → `ERROR`); decimalna tačka radi.
+  Potrebno je korisniku jasno navesti prihvaćeni format.
+
+## Evidencija svih sistemskih slučajeva
+
+U tabeli: **PROLAZ** = očekivani odgovor; **PROPUST** = odstupanje od usvojenog
+kriterijuma za validaciju/robustnost; **ZAPAŽANJE** = ograničenje ili otvoren zahtev.
+`A → B` u koloni ulaza znači dva uzastopna unosa u istoj sesiji, uz čekanje odgovora.
+
+| ID | Ulaz / radnja | Očekivano / istraživački kriterijum | Stvarno | Ocena |
+|---|---|---|---|---|
+| BB01 | `4+5` | 9.0 | 9.0 | PROLAZ |
+| BB02 | `10+5*4+3` | 33.0 | 33.0 | PROLAZ |
+| BB03 | `2+3*4` | 14.0 | 14.0 | PROLAZ |
+| BB04 | `10-3` | 7.0 | 7.0 | PROLAZ |
+| BB05 | `6*7` | 42.0 | 42.0 | PROLAZ |
+| BB06 | `10/4` | 2.5 | 2.5 | PROLAZ |
+| BB07 | `8/4*2` | 4.0 | 4.0 | PROLAZ |
+| BB08 | `8*4/2` | 16.0 | 16.0 | PROLAZ |
+| BB09 | `10-3+2` | 9.0 | 9.0 | PROLAZ |
+| BB10 | `10+3-2` | 11.0 | 11.0 | PROLAZ |
+| BB11 | `10-3-2` | 5.0 | 5.0 | PROLAZ |
+| BB12 | `8/4/2` | 1.0 | 1.0 | PROLAZ |
+| BB13 | `-5+2` | -3.0 | -3.0 | PROLAZ |
+| BB14 | `+5+2` | 7.0 | 7.0 | PROLAZ |
+| BB15 | `42` | 42.0 | 42.0 | PROLAZ |
+| BB16 | `0` | 0.0 | 0.0 | PROLAZ |
+| BB17 | `0.5+0.25` | 0.75 | 0.75 | PROLAZ |
+| BB18 | `razmaci oko 4 + 5` | 9.0 | 9.0 | PROLAZ |
+| BB19 | `abc` | greška / odbijanje | ERROR | PROLAZ |
+| BB20 | `2a+3` | greška / odbijanje | ERROR | PROLAZ |
+| BB21 | `*5` | greška / odbijanje | ERROR | PROLAZ |
+| BB22 | `5++2` | greška / odbijanje | ERROR | PROLAZ |
+| BB23 | `5//2` | greška / odbijanje | ERROR | PROLAZ |
+| BB24 | `tri razmaka` | greška / odbijanje | ERROR | PROLAZ |
+| BB25 | `Enter bez teksta` | greška / odbijanje | StringIndexOutOfBoundsException; kod 1 | PROPUST |
+| BB26 | `1+` | greška / odbijanje | 1.0 | PROPUST |
+| BB27 | `2-` | greška / odbijanje | 2.0 | PROPUST |
+| BB28 | `3*` | greška / odbijanje | 3.0 | PROPUST |
+| BB29 | `4/` | greška / odbijanje | 4.0 | PROPUST |
+| BB30 | `1+2+` | greška / odbijanje | 3.0 | PROPUST |
+| BB31 | `+` | greška / odbijanje | 0.0 | PROPUST |
+| BB32 | `-` | greška / odbijanje | 0.0 | PROPUST |
+| BB33 | `*` | greška / odbijanje | 0.0 | PROPUST |
+| BB34 | `/` | greška / odbijanje | 0.0 | PROPUST |
+| BB35 | `1++` | greška / odbijanje | 1.0 | PROPUST |
+| BB36 | `5/0` | greška / odbijanje (otvoreni kriterijum) | Infinity | ZAPAŽANJE |
+| BB37 | `0/0` | greška / odbijanje (otvoreni kriterijum) | NaN | ZAPAŽANJE |
+| BB38 | `16777216+1` | 16777217.0 (otvoreni kriterijum) | 1.6777216E7 | ZAPAŽANJE |
+| BB39 | `3.4e38*2` | greška / odbijanje (otvoreni kriterijum) | Infinity | ZAPAŽANJE |
+| BB40 | `NaN` | greška / odbijanje (otvoreni kriterijum) | NaN | ZAPAŽANJE |
+| BB41 | `Infinity` | greška / odbijanje (otvoreni kriterijum) | Infinity | ZAPAŽANJE |
+| BB42 | `2*-3` | -6.0 (otvoreni kriterijum) | ERROR | ZAPAŽANJE |
+| BB43 | `6/-2` | -3.0 (otvoreni kriterijum) | ERROR | ZAPAŽANJE |
+| BB44 | `5--2` | 7.0 (otvoreni kriterijum) | ERROR | ZAPAŽANJE |
+| BB45 | `1e3+2` | 1002.0 | 1002.0 | PROLAZ |
+| BB46 | `1e-3+2` | 2.001 (otvoreni kriterijum) | ERROR | ZAPAŽANJE |
+| BB47 | `2*(3+4)` | 14.0 (otvoreni kriterijum) | ERROR | ZAPAŽANJE |
+| BB48 | `1,5+2` | 3.5 (otvoreni kriterijum) | ERROR | ZAPAŽANJE |
+| BB49 | `5.000 jedinica spojenih sa +` | 5000.0 | StackOverflowError; kod 1 | PROPUST |
+| BB50 | `4+5 → 7-2` | 9.0 → 5.0 | 9.0 → 5.0 | PROLAZ |
+| BB51 | `4+5 → *` | 9.0 → ERROR | 9.0 → 9.0 | PROPUST |
+| BB52 | `7-2 → /` | 5.0 → ERROR | 5.0 → 5.0 | PROPUST |
+| BB53 | `exit` | uredan završetak (kod 0) | završetak bez greške; kod 0 | PROLAZ |
+| BB54 | `EOF bez reda` | uredan završetak (kod 0) | NoSuchElementException; kod 1 | PROPUST |
+| BB55 | `fajl sa redovima 4+5 i exit` | uredan završetak (kod 0) | 9.0; NoSuchElementException; kod 1 | PROPUST |
+
+## Jedinični test metode Calculate
+
+Fajl: `CalculatorTest.java`.
+Test: `calculateRespectsMultiplicationPrecedence` (jedan metod označen sa `@Test`).
+
+- Arrange: pripremljeni su brojevi `[10, 5, 4, 3]` i operatori `[+, *, +]`.
+- Act: direktno je pozvana metoda `Calculate`.
+- Assert: rezultat mora biti `33.0`, uz toleranciju `0.0001`.
+
+Metoda `Calculate` je privatna i ne vraća vrednost, nego upisuje rezultat u polje
+`finalResult`. Zato test koristi Java reflection za pristup metodi i rezultatu,
+bez menjanja vidljivosti ili logike originalnog programa. Pre poziva postavlja
+se `NaN`, kako test ne bi prošao zbog starog rezultata; prethodna vrednost se
+vraća u `finally` bloku. Liste su promenljive jer ih testirana metoda menja.
+Parser izraza nije deo ove jedinične provere; prethodne sistemske provere
+proveravaju i parser kroz korisnički interfejs.
+
+Rezultat stvarnog izvršavanja preko Maven-a:
+
+```text
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+BUILD SUCCESS
+```
+
+Prolaz jednog jediničnog testa potvrđuje ovaj slučaj prioriteta operacija;
+ne dokazuje ispravnost svih unosa i ne poništava sistemski pronađene propuste.
+
+## Pokretanje i ponavljanje provera
+
+Potreban je JDK 17 ili noviji. Maven Wrapper preuzima Maven i zavisnosti
+pri prvom pokretanju, pa je tada potrebna internet veza.
+`pom.xml` zadržava originalne Java fajlove u korenu; `CalculatorTest.java`
+kompajlira se zasebno kao test, uz JUnit zavisnost.
+
+U terminalu otvorenom u korenu preuzetog projekta, Windows:
+
+```bat
+mvnw.cmd test
+java -cp target\classes Start
+```
+
+Prva komanda pokreće jedinični test. Druga pokreće sam kalkulator.
+Može se koristiti i `pokreni_testove.cmd`, koji na kraju sačeka pritisak tastera.
+Ako Windows blokira izvršavanje `.cmd` fajla, Maven Wrapper može se pokrenuti
+direktno iz terminala kroz Javu:
+
+```bat
+java "-Dmaven.multiModuleProjectDirectory=." -cp .mvn\wrapper\maven-wrapper.jar org.apache.maven.wrapper.MavenWrapperMain test
+```
+
+Linux/macOS:
+
+```sh
+sh mvnw test
+java -cp target/classes Start
+```
+
+Neobavezno ponavljanje svih sistemskih slučajeva (nakon Maven kompilacije)
+zahteva i Python 3:
+
+```text
+python tools/test_blackbox.py
+```
+
+Skripta šalje ulaze stvarnom Java procesu, prikazuje pojedinačne odgovore i
+snima `test-evidence/black-box-results.json`. Izlaz `ODSTUPANJE` znači odstupanje
+od istraživačkog očekivanja; za razliku između propusta i otvorenih kriterijuma
+treba pogledati gornju tabelu. Broj završenih procesa nije broj JUnit testova.
+Uspešan kraj skripte znači da je prikupljena evidencija, ne da su svi slučajevi prošli.
+Brojčani izlaz poredi se sa konkretnim stringom iz kriterijuma; drugačije,
+matematički ekvivalentno formatiranje pri kasnijoj izmeni programa treba posebno oceniti.
+
+U `test-evidence/black-box-results.json` nalaze se originalni ulazi, odgovori,
+izuzeci i završni kodovi procesa iz ovog testiranja. Fajl
+`test-evidence/junit-result.txt` sadrži Surefire rezultat jediničnog testa.
+Generator dužeg izraza je `'+'.join(['1'] * 5000)`; pun ulaz je i u JSON evidenciji.
+
+## Zaključak
+
+Osnovne četiri operacije, provereni prioriteti i redosled operacija rade na
+navedenim primerima. Pre prihvatanja kalkulatora potrebno je rešiti odbijanje
+nepotpunih izraza, zavisnost rezultata od prethodnog unosa i neobrađene padove.
+Zatim treba dogovoriti numerički opseg i preciznost, deljenje nulom i podržanu
+sintaksu. Ovaj assignment beleži rezultate testiranja; ispravke produkcionog
+koda nisu deo ove predaje.
